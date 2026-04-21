@@ -1,0 +1,9 @@
+node_modules/
+build/
+*.log
+android/build/
+android/.gradle/
+android/.cxx/
+ios/build/
+ios/Pods/
+*.pbxproj

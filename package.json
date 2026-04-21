@@ -1,0 +1,44 @@
+{
+  "name": "react-native-image-compositor",
+  "version": "1.0.0",
+  "description": "Fast native image compositor for React Native / Expo. Composite images onto backgrounds with flexible canvas dimensions, padding, scale modes, and alignment — powered by the Android Canvas API.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "android",
+    "expo-module.config.json"
+  ],
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepublishOnly": "expo-module prepublishOnly",
+    "expo-module": "expo-module"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "image",
+    "compositor",
+    "canvas",
+    "background",
+    "overlay",
+    "android",
+    "native"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/superkalam/react-native-image-compositor"
+  },
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": ">=50.0.0"
+  },
+  "devDependencies": {
+    "expo-module-scripts": "*"
+  }
+}
